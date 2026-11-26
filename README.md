@@ -1,4 +1,4 @@
-# Paper 1 code release — flexBP surrogate UQ/SA and reliability workflow
+# Paper 1 code release —  surrogate UQ/SA and reliability workflow
 
 Source code accompanying Paper 1 (OpenMC-based hybrid Latin hypercube sampling, Gaussian-process /
 PCE surrogates with calibration gates, Sobol/Morris/HSIC sensitivity analysis, UQ propagation and
