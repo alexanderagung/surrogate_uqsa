@@ -4,7 +4,7 @@ Source code accompanying Paper 1 (OpenMC-based hybrid Latin hypercube sampling, 
 PCE surrogates with calibration gates, Sobol/Morris/HSIC sensitivity analysis, UQ propagation and
 Monte Carlo reliability screening of a flexible-burnable-poison core at BOL).
 
-> Article: *TO BE ADDED* · Data archive (Zenodo): *TO BE ADDED (DOI)* · License: BSD-3-Clause
+> Article: *TO BE ADDED* · Data archive (Zenodo): https://doi.org/10.5281/zenodo.24572030 · License: BSD-3-Clause
 
 ## What is (and is not) in this repository
 
