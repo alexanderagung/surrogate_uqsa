@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article and this repository."
+title: "Source code for Paper 1: surrogate-based uncertainty quantification, sensitivity analysis and reliability screening of a flexible-burnable-poison (flexBP) core model"
+authors:
+  - family-names: Agung
+    given-names: Alexander
+license: BSD-3-Clause
+repository-code: "https://github.com/TO-BE-ADDED/REPOSITORY"
+# doi: TO BE ADDED (Zenodo archive of the release tag)
+# preferred-citation: TO BE ADDED after acceptance

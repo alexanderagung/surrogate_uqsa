@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "seed": 20260714,
+  "expected_samples": 2000,
+  "validation": {
+    "models": ["gp", "pce"],
+    "cv_folds": 5,
+    "repeats": 3,
+    "gp_restarts": 1,
+    "pce_order": 2,
+    "common_samples": 10000,
+    "learning_sizes": "250,500,1000,1500,2000"
+  },
+  "training": {
+    "cv_folds": 5,
+    "gp_restarts": 2,
+    "with_pce": true,
+    "pce_order": 2,
+    "jobs": -1
+  },
+  "uq": {
+    "n_samples": 50000,
+    "jobs": -1,
+    "eligible_only_mode_b": true
+  },
+  "sa": {
+    "jobs": -1,
+    "morris_trajectories": 100,
+    "morris_num_levels": 4,
+    "sobol_n_base": 1024,
+    "sobol_pce_n_base_fallback": 2048,
+    "extra_n_samples": 20000,
+    "hsic_max_n": 2000
+  },
+  "reliability": {
+    "limits": [],
+    "solver": "cobyla",
+    "max_iterations": 2000,
+    "max_calls": 5000,
+    "constraint_error": 0.0001,
+    "subset_sampling": true
+  }
+}

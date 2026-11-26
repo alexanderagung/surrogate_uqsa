@@ -1,0 +1,16 @@
+{
+  "case": "none",
+  "campaign_root": "campaign_results/none_direct_n2000",
+  "results_csv": "01_openmc/results/lhs_sensitivity_results_postprocessed.csv",
+  "oof_csv": "03_surrogate/cv/cv_predictions_max_ppf.csv",
+  "cv_report": "03_surrogate/cv/cv_report.json",
+  "training_manifest": "03_surrogate/models/training_manifest.json",
+  "model": "03_surrogate/models/gp_max_ppf.joblib",
+  "inspect_trusted_model": false,
+  "extract_statepoints": false,
+  "statepoint_filename": "statepoint.160.h5",
+  "symmetry_map": null,
+  "symmetry_verified": false,
+  "label_atol": 0.000001,
+  "top_fraction": 0.1
+}

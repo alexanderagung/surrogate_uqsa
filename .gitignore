@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+# Local/active configuration (only *.example.json are tracked)
+config/campaigns.json
+config/analysis.json
+config/criteria.json
+
+config/transfer.json
+# Run products stay local or go to the data archive (Zenodo)
+campaign_results/
+comparison_results/
+workflow_runs/
+publication_results/
+notebook_runs/
+experiments/**/runs/
+experiments/**/logs/
+experiments/**/*.local.json
+kinetics_parameters/runs/
+RESULTS_INDEX.csv

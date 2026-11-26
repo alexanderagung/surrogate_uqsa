@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "ssh_options": [
+    "-i",
+    "~/.ssh/id_ed25519_openmc_transfer",
+    "-o",
+    "BatchMode=yes",
+    "-o",
+    "ServerAliveInterval=60",
+    "-o",
+    "ServerAliveCountMax=10"
+  ],
+  "campaigns": {
+    "none": {
+      "host": "USER@SERVER_NONE",
+      "tag": "none_direct_n2000",
+      "design": "none_direct_sliced_n2000",
+      "source_project": "/absolute/path/to/none/project",
+      "source_runs": "/absolute/path/to/none/results",
+      "source_design_dir": "/absolute/path/to/none/original/design_directory",
+      "source_campaign_logs": "/absolute/path/to/none/campaign/09_logs",
+      "source_loose_logs": [],
+      "source_transfer_manifest": "/path/to/openmc_none_transfer_manifest.json"
+    },
+    "gadolinia": {
+      "host": "USER@SERVER_GADOLINIA",
+      "tag": "gadolinia_10wt_direct_n2000",
+      "design": "gadolinia_10wt_direct_sliced_n2000",
+      "source_project": "/absolute/path/to/gadolinia/project",
+      "source_runs": "/absolute/path/to/gadolinia/results",
+      "source_design_dir": "/absolute/path/to/gadolinia/original/design_directory",
+      "source_campaign_logs": "/absolute/path/to/gadolinia/campaign/09_logs",
+      "source_loose_logs": [],
+      "source_transfer_manifest": "/path/to/openmc_gadolinia_transfer_manifest.json"
+    },
+    "erbia": {
+      "host": "USER@SERVER_ERBIA",
+      "tag": "erbia_10wt_direct_n2000",
+      "design": "erbia_10wt_direct_sliced_n2000",
+      "source_project": "/absolute/path/to/erbia/project",
+      "source_runs": "/absolute/path/to/erbia/results",
+      "source_design_dir": "/absolute/path/to/erbia/original/design_directory",
+      "source_campaign_logs": "/absolute/path/to/erbia/campaign/09_logs",
+      "source_loose_logs": [],
+      "source_transfer_manifest": "/path/to/openmc_erbia_transfer_manifest.json"
+    }
+  }
+}

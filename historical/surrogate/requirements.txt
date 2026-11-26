@@ -1,0 +1,22 @@
+numpy>=2.1
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+SALib>=1.5
+chaospy>=4.3
+joblib>=1.4
+openturns>=1.24
+matplotlib>=3.8
+
+# Note (found while building this pipeline): chaospy's analytic Sobol
+# route (cp.Sens_m / cp.Sens_t, used in fit_pce.py) calls into numpoly,
+# whose numpy.reshape(..., shape=...) call requires a numpy version that
+# accepts `shape` as a reshape keyword. With numpoly 1.3.9 + numpy==2.0.2
+# this raised `TypeError: reshape() got an unexpected keyword argument
+# 'shape'`. numpy>=2.1 is listed above on that basis, but this combination
+# itself was not verified end-to-end (only numpy==2.0.2, where it fails,
+# and numpy==1.26.4, where numpoly<=1.2.11 fails differently via a
+# removed numpy.product). If cp.Sens_m/Sens_t still fails on your machine,
+# run_sobol_pce.py automatically falls back to Saltelli sampling + SALib
+# on the same PCE surrogate, which does not depend on this chaospy
+# internal and was verified to work.

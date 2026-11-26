@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "analysis_config": "analysis.json",
+  "criteria_config": "criteria.json",
+  "quality_config": "publication.example.json",
+  "campaigns": {
+    "none": {
+      "root": "campaign_results/none_direct_n2000",
+      "source": null,
+      "design_name": "none_direct_sliced_n2000.csv"
+    },
+    "gadolinia": {
+      "root": "campaign_results/gadolinia_10wt_direct_n2000",
+      "source": null,
+      "design_name": "gadolinia_10wt_direct_sliced_n2000.csv"
+    },
+    "erbia": {
+      "root": "campaign_results/erbia_10wt_direct_n2000",
+      "source": null,
+      "design_name": "erbia_10wt_direct_sliced_n2000.csv"
+    }
+  },
+  "last_updated": "2026-09-11 21:32:02 WIB"
+}

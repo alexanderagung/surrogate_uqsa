@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-07-26 20:05:00 WIB",
+  "comparison_id": "none_vs_gadolinia_vs_erbia_n2000",
+  "reference_case": "none",
+  "cases": {
+    "none": {
+      "label": "No burnable poison",
+      "campaign_root": "campaign_results/none_direct_n2000"
+    },
+    "gadolinia": {
+      "label": "Gadolinia (10 wt%)",
+      "campaign_root": "campaign_results/gadolinia_10wt_direct_n2000"
+    },
+    "erbia": {
+      "label": "Erbia (10 wt%)",
+      "campaign_root": "campaign_results/erbia_10wt_direct_n2000"
+    }
+  },
+  "matched_input": {
+    "n_samples": 20000,
+    "seed": 20260726,
+    "poison_concentration_mode": "nominal"
+  },
+  "bootstrap": {
+    "resamples": 1000,
+    "max_points_per_case": 5000,
+    "seed": 20260726
+  }
+}
+

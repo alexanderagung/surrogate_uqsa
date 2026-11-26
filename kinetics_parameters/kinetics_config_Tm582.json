@@ -1,0 +1,29 @@
+{
+  "_comment": "MTC dan koefisien void di sekitar T_mod = 582 K (P = 15 MPa, T_f = 900 K). Lima titik MTC (562-602 K) agar kemiringan lokal di 582 K bisa diambil dari fit kuadratik; densitas air nonlinier karena T_sat(15 MPa) = 615 K. Void = densitas pendingin teras diturunkan pada 582 K. Hasil di runs/none_Tm582_<profil>/.",
+  "campaign_tag": "Tm582",
+  "reactor_type": "none",
+  "poison_concentration": null,
+  "nominal": {
+    "fuel_temp": 900.0,
+    "mod_temp": 582.0,
+    "water_pressure": 15.0
+  },
+  "ftc_fuel_temps": [],
+  "mtc_mod_temps": [562.0, 572.0, 592.0, 602.0],
+  "void_fractions_pct": [5.0, 10.0],
+  "void_region": "core",
+  "cross_sections": "${OPENMC_CROSS_SECTIONS}",
+  "profile": "standard",
+  "profiles": {
+    "smoke":    {"particles": 2000,  "batches": 40,  "inactive": 20},
+    "quick":    {"particles": 10000, "batches": 160, "inactive": 80},
+    "standard": {"particles": 20000, "batches": 200, "inactive": 100},
+    "fine":     {"particles": 40000, "batches": 250, "inactive": 100}
+  },
+  "generations_per_batch": 1,
+  "nominal_ifp": true,
+  "ifp_n_generation": 10,
+  "ifp_beta_per_group": true,
+  "seed": 1,
+  "run_prompt_case": false
+}

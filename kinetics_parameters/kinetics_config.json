@@ -1,0 +1,27 @@
+{
+  "_comment": "Konfigurasi run OpenMC ringan untuk FTC, MTC, koefisien void, beta_eff, dan Lambda. void_region: core = hanya pendingin di dalam fuel assembly; all = seluruh air termasuk reflektor. Geometri/material diambil dari reactor/base_model.py (nilai nominal = default generate_core_xmls).",
+  "reactor_type": "none",
+  "poison_concentration": null,
+  "nominal": {
+    "fuel_temp": 900.0,
+    "mod_temp": 571.0,
+    "water_pressure": 15.0
+  },
+  "ftc_fuel_temps": [600.0, 1200.0],
+  "mtc_mod_temps": [551.0, 591.0],
+  "void_fractions_pct": [5.0, 10.0],
+  "void_region": "core",
+  "cross_sections": "${OPENMC_CROSS_SECTIONS}",
+  "profile": "standard",
+  "profiles": {
+    "smoke":    {"particles": 2000,  "batches": 40,  "inactive": 20},
+    "quick":    {"particles": 10000, "batches": 160, "inactive": 80},
+    "standard": {"particles": 20000, "batches": 200, "inactive": 100},
+    "fine":     {"particles": 40000, "batches": 250, "inactive": 100}
+  },
+  "generations_per_batch": 1,
+  "ifp_n_generation": 10,
+  "ifp_beta_per_group": true,
+  "seed": 1,
+  "run_prompt_case": true
+}

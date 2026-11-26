@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "last_updated": "2026-09-11 17:48:00 WIB",
+  "publication_scope": {
+    "stage": "draft",
+    "priority_qoi": [
+      "k_eff",
+      "max_ppf",
+      "pin_ppf",
+      "axial_ppf",
+      "total_ppf_fq"
+    ],
+    "include_priority_qoi_even_if_not_accepted": true
+  },
+  "quality_gates": {
+    "accepted_r2_min": 0.9,
+    "conditional_r2_min": 0.6,
+    "calibration": {
+      "min_samples": 30,
+      "ks_alpha": 0.05,
+      "max_ks_statistic": 0.1,
+      "max_abs_z_mean": 0.15,
+      "z_std_min": 0.8,
+      "z_std_max": 1.25,
+      "coverage_level": 0.95,
+      "coverage_min": 0.9,
+      "coverage_max": 0.98
+    }
+  },
+  "figures": {
+    "max_qoi_panels": 6,
+    "top_parameters": 6,
+    "dpi": 600
+  },
+  "labels": {
+    "k_eff": "Effective multiplication factor",
+    "max_ppf": "Assembly radial peaking factor",
+    "pin_ppf": "Pin peaking factor",
+    "axial_ppf": "Axial peaking factor",
+    "total_ppf_fq": "Separable total peaking factor",
+    "direct_hot_channel_fq": "Direct hot-channel Fq",
+    "radial_leakage_fraction": "Radial leakage fraction",
+    "leakage_total_per_source": "Total leakage per source neutron",
+    "radius": "Fuel radius",
+    "pitch": "Pin pitch",
+    "enrichment_a": "Enrichment A",
+    "enrichment_b": "Enrichment B",
+    "enrichment_c": "Enrichment C",
+    "fuel_density": "Fuel density",
+    "clad_density": "Cladding density",
+    "clad_thickness": "Cladding thickness",
+    "gap_thickness": "Gap thickness",
+    "poison_concentration": "Burnable-poison concentration"
+  }
+}

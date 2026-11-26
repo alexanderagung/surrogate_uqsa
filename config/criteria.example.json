@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "limits": [
+    {
+      "output": "k_eff",
+      "threshold": 1.5,
+      "direction": "greater",
+      "target_pf": null,
+      "basis": "User-selected BOL screening threshold; not a regulatory limit"
+    },
+    {
+      "output": "max_ppf",
+      "threshold": 2.3,
+      "direction": "greater",
+      "target_pf": null,
+      "basis": "User-selected design screening threshold"
+    }
+  ],
+  "delta_rho_min": null,
+  "joint_criteria": [],
+  "last_updated": "2026-09-11 21:32:02 WIB"
+}

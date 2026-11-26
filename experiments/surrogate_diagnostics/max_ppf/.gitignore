@@ -1,0 +1,4 @@
+runs/
+RESULTS_INDEX.csv
+config/*.local.json
+__pycache__/
